@@ -21,7 +21,7 @@ title: "BACK TO BLACK"
 
 > 13:00 \[ \] [Exhibition: (For) Generations of Queers](https://fb.me/e/6L0uJ9cNj) @ [SLM](https://slmstockholm.se/en/)
 >
-> 19:00 \[*\] [BLUF Dinner](https://www.instagram.com/blufstockholm/) @ [TBA]() (dress code)
+> 19:00 \[*\] [BLUF Dinner](https://luma.com/4sdw1o2i) @ [Da Luigi](https://www.google.com/maps/search/?api=1&query=59.315671599999995%2C18.0643937&query_place_id=ChIJeXNReOV3X0YR-xhY9rddJes) (dress code)
 >
 > 18:00 \[s\] [Pups](https://slmstockholm.se/events/2026-11-28-group-pups/?lang=en) @ [SLM](https://slmstockholm.se/en/) (men only, dress code)
 >

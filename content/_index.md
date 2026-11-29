@@ -33,7 +33,7 @@ title: "BACK TO BLACK"
 >
 > 15:00 \[ \] [Proteus Leather Fika](https://instagram.com/proteuslthrswe) @ [Johan & Nyström](https://maps.app.goo.gl/fnByfYw6hqFgMWXg9)
 >
-> 13:00 \[*\] [Guided tour](https://forms.gle/qjBf9ChSA6X7Lp6f7) @ [Riksdagshuset](https://maps.app.goo.gl/f2znbCTkToF3a2Mm9)
+> 16:00 \[*\] [Guided tour](https://forms.gle/qjBf9ChSA6X7Lp6f7) @ [Riksdagshuset](https://maps.app.goo.gl/f2znbCTkToF3a2Mm9)
 >
 > 17:00 \[sw\] [BDSM](https://slmstockholm.se/events/2026-11-29-group-bdsm/) @ [SLM](https://slmstockholm.se/en/) (dress code)
 

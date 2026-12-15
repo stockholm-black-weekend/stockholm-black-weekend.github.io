@@ -7,6 +7,12 @@ title: "BACK TO BLACK"
 
 # UPCOMING PROGRAM
 
+# Wednesday, January 27th
+
+> 18:30 \[ \] [Jim Queen Premiere](https://secure.tickster.com/sv/fzm0u79c52t2j7k/products) @ [Bio Skandia](https://bioskandia.se/)
+>
+> 19:00 \[s\] [Cruising Pub](https://slmstockholm.se/events/2027-01-27-cruising-pub/?lang=en) @ [SLM](https://slmstockholm.se/en/) (men only)
+
 # Thursday, January 28th
 
 > 18:00 \[w\] [Club Wish](https://instagram.com/clubwishsthlm) @ [SLM](https://slmstockholm.se/en/) (no cis-men, dress code)
@@ -21,7 +27,7 @@ title: "BACK TO BLACK"
 
 > 13:00 \[*\] [Guided tour]() @ [TBA]()
 >
-> 19:00 \[*\] [BLUF Dinner](https://luma.com/4sdw1o2i) @ [TBA]() (dress code)
+> 19:00 \[*\] [BLUF Dinner]() @ [TBA]() (dress code)
 >
 > 22:00 \[s\] [Club Berlin](https://slmstockholm.se/events/2027-01-30-black-weekend-club-berlin/?lang=en) @ [SLM](https://slmstockholm.se/en/) (men only, dress code)
 
@@ -41,7 +47,7 @@ w _[Wish membership required. Apply before doors open](https://www.clubwish.se/a
 
 # 2027 DATES
 
-> 28-31 January
+> 27-31 January
 >
 > 18-21 March
 >

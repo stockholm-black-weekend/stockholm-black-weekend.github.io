@@ -9,7 +9,7 @@ title: "BACK TO BLACK"
 
 # Wednesday, January 27th
 
-> 18:30 \[ \] [Jim Queen Premiere](https://secure.tickster.com/sv/fzm0u79c52t2j7k/products) @ [Bio Skandia](https://bioskandia.se/)
+> 18:30 \[ \] [Jim Queen Premiere (BIGGER BOLDER GAYER)](https://secure.tickster.com/sv/fzm0u79c52t2j7k/products) @ [Bio Skandia](https://bioskandia.se/)
 >
 > 19:00 \[s\] [Cruising Pub](https://slmstockholm.se/events/2027-01-27-cruising-pub/?lang=en) @ [SLM](https://slmstockholm.se/en/) (men only)
 
